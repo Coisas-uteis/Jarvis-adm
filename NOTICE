@@ -1,0 +1,20 @@
+JARVIS ADM
+Copyright 2026 [seu nome / organização]
+
+Este produto contém código derivado de:
+
+1. OpenJarvis (https://github.com/open-jarvis/OpenJarvis)
+   Copyright OpenJarvis contributors
+   Licenciado sob Apache License, Version 2.0 (ver arquivo LICENSE).
+   Módulos de referência: core, engine, intelligence, agents, memory,
+   sandbox, security, server, speech, tools.
+
+2. OpenClaude / DynCloud (https://github.com/Twigpine/openclaude)
+   Copyright Twigpine and OpenClaude contributors
+   Licenciado sob MIT License (ver arquivo LICENSE-MIT).
+
+Arquivos derivados destas fontes e modificados neste projeto estão sinalizados
+com um comentário "Adaptado de <projeto>" no topo do respectivo arquivo,
+conforme exigido pela Seção 4(b) da Apache License 2.0.
+
+Este arquivo é apenas informativo e não modifica os termos das licenças acima.
